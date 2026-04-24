@@ -1,3 +1,4 @@
+
 # Cyber Risk Scoring Platform
 
 This repository contains a full-stack cyber risk scoring application with:
@@ -71,3 +72,6 @@ npm run dev
 cd d:\INTERNSHIP\projectt\frontend
 npm run build
 ```
+=======
+# AI-Based-Cyber-Risk-Scoring
+
