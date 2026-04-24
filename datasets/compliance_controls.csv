@@ -1,0 +1,11 @@
+id,control_name,implemented,weight
+1,Access Control Policy,true,0.15
+2,Data Encryption,false,0.20
+3,Network Security,true,0.10
+4,Incident Response Plan,false,0.15
+5,Backup Policy,true,0.10
+6,Patch Management,true,0.10
+7,User Authentication,true,0.05
+8,Logging and Monitoring,false,0.05
+9,Firewall Configuration,true,0.05
+10,Secure Configuration,false,0.05

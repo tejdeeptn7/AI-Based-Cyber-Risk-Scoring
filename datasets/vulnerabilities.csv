@@ -1,0 +1,11 @@
+id,asset_id,severity,cvss_score,description
+1,1,8,8.5,Outdated Apache version
+2,2,9,9.1,SQL Injection vulnerability
+3,3,5,5.5,Weak password policy
+4,4,6,6.2,Open port exposure
+5,5,7,7.4,Cloud misconfiguration
+6,6,4,4.8,Missing updates
+7,7,8,8.0,Privilege escalation risk
+8,8,6,6.5,Unpatched service
+9,9,5,5.9,Router misconfiguration
+10,10,3,3.5,Low risk exposure

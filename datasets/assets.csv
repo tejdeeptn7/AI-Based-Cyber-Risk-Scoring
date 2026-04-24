@@ -1,0 +1,11 @@
+id,organization_id,name,type,department,asset_criticality,vulnerability_severity,compliance_score,incident_count,created_at
+101,1,Web Server,Server,IT,9,8,75,2,4/1/2026 10:00
+102,1,Database Server,Server,IT,10,9,70,1,4/1/2026 10:05
+103,1,Employee Laptop 1,Endpoint,HR,6,5,80,0,4/1/2026 10:10
+104,2,Firewall,Network Device,Security,8,7,85,1,4/1/2026 10:15
+105,2,Cloud VM 1,Cloud,DevOps,7,6,78,2,4/1/2026 10:20
+106,1,Employee Laptop 2,Endpoint,Finance,5,4,82,0,4/1/2026 10:25
+107,3,Application Server,Server,IT,9,8,76,3,4/1/2026 10:30
+108,3,Backup Server,Server,IT,8,6,88,1,4/1/2026 10:35
+109,2,Router,Network Device,Security,7,5,83,0,4/1/2026 10:40
+110,1,Cloud Storage,Cloud,DevOps,6,4,90,0,4/1/2026 10:45
